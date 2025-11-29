@@ -1,0 +1,5 @@
+{
+  "name": "Copy of MEXC Algo-Trader Pro",
+  "description": "Professional algorithmic trading dashboard for MEXC Futures. Includes signal parsing, automated execution, and real-time monitoring.",
+  "requestFramePermissions": []
+}
